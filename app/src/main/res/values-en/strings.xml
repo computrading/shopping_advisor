@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_name">🛒 Name</string>
+    <string name="label_brand">🏷️ Brand</string>
+    <string name="label_categories">📂 Categories</string>
+    <string name="label_countries">🌍 Countries</string>
+    <string name="label_ingredients">🥣 Ingredients</string>
+    <string name="label_nutrition_header">⚗️ Nutritional values per 100g</string>
+    <string name="label_energy">Energy (kcal)</string>
+    <string name="label_fat">Fat</string>
+    <string name="label_sugars">Sugars</string>
+    <string name="label_proteins">Proteins</string>
+    <string name="label_salt">Salt</string>
+    <string name="scan_code">Scan code</string>
+    <string name="scan_waiting">Waiting a scan…</string>
+</resources>

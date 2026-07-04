@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Barcodescanner</string>
+    <string name="label_name">🛒 Nome</string>
+    <string name="label_brand">🏷️ Marca</string>
+    <string name="label_categories">📂 Categorie</string>
+    <string name="label_countries">🌍 Paesi</string>
+    <string name="label_ingredients">🥣 Ingredienti</string>
+    <string name="label_nutrition_header">⚗️ Valori nutrizionali per 100g</string>
+    <string name="label_energy">Energia (kcal)</string>
+    <string name="label_fat">Grassi</string>
+    <string name="label_sugars">Zuccheri</string>
+    <string name="label_proteins">Proteine</string>
+    <string name="label_salt">Sale</string>
+    <string name="scan_code">Scansiona codice</string>
+    <string name="scan_waiting">In attesa di scansione...</string>
+</resources>
